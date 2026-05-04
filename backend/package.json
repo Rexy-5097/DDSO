@@ -1,0 +1,12 @@
+{
+  "name": "ddso-backend",
+  "version": "1.0.0",
+  "description": "WebSocket bridge for DDSO kernel telemetry",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
