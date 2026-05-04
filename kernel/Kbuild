@@ -1,0 +1,2 @@
+obj-m += ddso.o
+ccflags-y := -I$(src) -I$(srctree)/block

@@ -1,0 +1,5 @@
+NAME   SIZE MODEL        TYPE
+sda  388.6M Virtual Disk disk
+sdb    186M Virtual Disk disk
+sdc      3G Virtual Disk disk
+sdd      1T Virtual Disk disk
